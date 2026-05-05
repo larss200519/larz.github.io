@@ -1,0 +1,641 @@
+/* 
+   The * symbol means ALL elements.
+   This removes the default spacing
+   that browsers automatically add.
+*/
+*{
+    margin: 0;          /* Removes outer spacing */
+    padding: 0;         /* Removes inner spacing */
+
+    /* Makes width and height easier to control when adding padding and borders.*/
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; /* Changes the font style of all text */
+}
+
+
+/* =====================================
+   BODY STYLE
+===================================== */
+
+body{
+
+    /*  Creates a gradient background from dark green to lighter green going from left to right.*/
+    background: linear-gradient(to right, #04351f, #0b6b42);
+
+    /* Makes sure the body takes the full height of the screen.*/
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   HEADER SECTION
+===================================== */
+
+header{
+
+    
+    display: flex; /* Flexbox arranges items horizontally in one line.*/
+    justify-content: space-between; /* Places the logo/title on the leftand navigation on the right.*/
+    align-items: center; /* Vertically centers the items */
+    padding: 20px 60px; /* Adds spacing inside the header */
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(5px); /* Adds blur effect behind the header */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4); /* Creates shadow below the header */
+}
+
+
+/* =====================================
+   HEADER TITLE
+===================================== */
+
+header h2{
+
+    color: white; /* Changes text color to white */
+    font-size: 32px; /* Makes the title bigger */
+    letter-spacing: 2px; /* Adds spacing between letters */
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 18px;
+    transition: 0.3s;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+nav a:hover{
+    background: #ffcc00;
+    color: #222;
+}
+
+/* =========================
+   INDEX PAGE
+========================= */
+
+  *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(to right, #04351f, #0b6b42);
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: rgba(0,0,0,0.7);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        }
+
+        header h2{
+            color: white;
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        /* NAVIGATION */
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 18px;
+            transition: 0.3s;
+            padding: 8px 15px;
+            border-radius: 8px;
+        }
+
+        nav a:hover{
+            background: #ffcc00;
+            color: #222;
+        }
+
+      /* CONTENT CONTAINER */
+/* =========================
+   HOME PAGE (INDEX)
+========================= */
+
+/* CONTENT */
+/* MAIN CONTENT */
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px;
+    gap: 60px;
+}
+
+/* LEFT SIDE */
+.text-box{
+    width: 55%;
+    color: white;
+}
+
+.text-box h1{
+    font-size: 75px;
+    margin-bottom: 25px;
+
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.4);
+}
+
+.text-box p{
+    font-size: 22px;
+    line-height: 1.8;
+
+    background: rgba(255,255,255,0.1);
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(5px);
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* BUTTON */
+.btn{
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 12px 30px;
+
+    background: white;
+    color: #05472A;
+
+    text-decoration: none;
+
+    border-radius: 12px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #ffcc00;
+    color: #222;
+}
+
+/* RIGHT SIDE IMAGE */
+.image-box img{
+    width: 500px;
+
+    border: 12px solid white;
+
+    border-radius: 25px;
+
+    padding: 12px;
+
+    background: #222;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+
+    transition: 0.4s;
+}
+
+.image-box img:hover{
+    transform: scale(1.03);
+}
+
+/* RESPONSIVE */
+@media(max-width: 1000px){
+
+    .container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-box{
+        width: 100%;
+    }
+
+    .text-box h1{
+        font-size: 55px;
+    }
+
+    .image-box img{
+        width: 300px;
+    }
+}
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-container{
+    width: 75%;
+    margin: 70px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background: rgba(255,255,255,0.08);
+    border: 2px solid rgba(255,255,255,0.15);
+
+    padding: 50px;
+    border-radius: 30px;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.about-left{
+    flex: 1;
+    color: white;
+}
+
+.about-left h1{
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.about-left h3{
+    font-size: 24px;
+    color: #c9ffd8;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+.about-left p{
+    font-size: 21px;
+    line-height: 1.9;
+    color: #f1f1f1;
+}
+
+.about-right{
+    width: 320px;
+    text-align: center;
+}
+
+.profile-box{
+    background: rgba(255,255,255,0.12);
+    padding: 35px 25px;
+    border-radius: 25px;
+    border: 2px solid rgba(255,255,255,0.15);
+}
+
+.circle{
+    width: 130px;
+    height: 130px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    margin: auto;
+    margin-bottom: 20px;
+
+    border: 4px solid white;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.circle img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.profile-box h2{
+    color: white;
+    margin-bottom: 10px;
+}
+
+.profile-box span{
+    color: #d9d9d9;
+    font-size: 18px;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+
+    background: white;
+    color: #05472A;
+
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #05472A;
+    color: white;
+    border: 1px solid white;
+}
+
+/* =========================
+   DIARY PAGE
+========================= */
+
+/* =========================
+   DIARY SECTION
+========================= */
+
+.diary-container{
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 60px auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 35px;
+}
+
+/* DIARY CARD */
+
+.diary-card{
+    background: rgba(255,255,255,0.10);
+
+    border: 2px solid rgba(255,255,255,0.2);
+
+    border-left: 8px solid #ffcc00;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+.diary-card:hover{
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* TITLE */
+
+.diary-card h1{
+    color: #ffcc00;
+
+    font-size: 38px;
+
+    margin-bottom: 18px;
+
+    letter-spacing: 1px;
+}
+
+/* PARAGRAPH */
+
+.diary-card p{
+    color: white;
+
+    font-size: 20px;
+
+    line-height: 1.9;
+
+    text-align: justify;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .diary-card{
+        padding: 25px;
+    }
+
+    .diary-card h1{
+        font-size: 28px;
+    }
+
+    .diary-card p{
+        font-size: 17px;
+        line-height: 1.7;
+    }
+}
+
+@media(max-width: 480px){
+
+    .diary-card h1{
+        font-size: 23px;
+    }
+
+    .diary-card p{
+        font-size: 15px;
+    }
+}
+/* =========================
+   GALLERY PAGE
+========================= */
+
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #05472A;
+        }
+
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #222;
+        }
+
+        header h2{
+            color: white;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: #ffcc00;
+        }
+
+        /* Gallery Style */
+        section{
+            width: 90%;
+            margin: 40px auto;
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .section-item {
+            position: relative;
+        }
+
+
+
+        section img{
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+
+            border-radius: 15px;
+            transition: 0.4s;
+            cursor: pointer;
+
+        
+        }
+
+        section img:hover{
+            transform: scale(1.05);
+            
+        }
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+}
+
+.contact-container{
+    width: 700px;
+    background: rgba(255,255,255,0.12);
+    padding: 40px;
+    border-radius: 25px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    text-align: center;
+    color: white;
+}
+
+.contact-container h1{
+    font-size: 55px;
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.4);
+}
+
+.contact-container p{
+    color: #f1f1f1;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.info-box{
+    background: rgba(255,255,255,0.15);
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.info-box:hover{
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.22);
+}
+
+.info-box h3{
+    color: #ffcc00;
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+.info-box span,
+.info-box a{
+    color: white;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.info-box a:hover{
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 1000px){
+
+    .container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section{
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .headerImage img{
+        width: 320px;
+    }
+
+    section h1{
+        font-size: 50px;
+    }
+}
+
+@media(max-width: 900px){
+
+    .about-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-left h1{
+        font-size: 45px;
+    }
+
+    .about-left p{
+        font-size: 18px;
+    }
+
+    header{
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media(max-width: 768px){
+
+    nav{
+        text-align: center;
+    }
+
+    .contact-container{
+        width: 95%;
+        padding: 25px;
+    }
+
+    .contact-container h1{
+        font-size: 40px;
+    }
+}
